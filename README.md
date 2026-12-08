@@ -121,8 +121,8 @@ The dataset contains restaurant-related information, including:
 
 **Dhanunjaya Rao Sivvala**
 
-- GitHub: https://github.com/Dhanu9676
-- LinkedIn: Add your LinkedIn profile URL
+- GitHub: https://github.com/DhanunjayaRaoSivvala
+  
 
 ---
 
